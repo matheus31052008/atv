@@ -6,13 +6,3 @@ const texto = document.getElementById('texto');
 botao.addEventListener('click', function () {
   texto.style.color = 'red';
 });
-
-// Exibe o código JS na página como exemplo
-const codigoVisivel = `const botao = document.getElementById('botao');
-const texto = document.getElementById('texto');
-
-botao.addEventListener('click', function () {
-  texto.style.color = 'red';
-});`;
-
-document.getElementById('codigo-js').textContent = codigoVisivel;
